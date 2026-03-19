@@ -1,0 +1,164 @@
+/* Terra Cut Supply - Industrial Website Styles */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #0B0C0E;
+  color: #F6F7F9;
+  overflow-x: hidden;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Sora', sans-serif;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+/* App Container */
+.app {
+  min-height: 100vh;
+  position: relative;
+}
+
+.main-content {
+  position: relative;
+}
+
+/* Section Z-Index Stacking */
+#hero { z-index: 10; }
+#categories { z-index: 20; }
+#featured { z-index: 30; }
+#undercarriage { z-index: 40; }
+#attachments { z-index: 50; }
+#value { z-index: 60; }
+#wear-parts { z-index: 70; }
+#cutting-edges { z-index: 80; }
+#track-range { z-index: 90; }
+#shipping { z-index: 100; }
+#testimonial { z-index: 110; }
+#contact { z-index: 120; }
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0C0E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2d33;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3d43;
+}
+
+/* Selection */
+::selection {
+  background: rgba(209, 59, 59, 0.3);
+  color: #F6F7F9;
+}
+
+/* Focus Styles */
+*:focus-visible {
+  outline: 2px solid #D13B3B;
+  outline-offset: 2px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Mobile Optimizations */
+@media (max-width: 1024px) {
+  .pinned-section {
+    height: auto;
+    min-height: 100vh;
+  }
+}
+
+/* Button Hover Effects */
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Link Styles */
+a {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Image Loading */
+img {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+img[data-loading="true"] {
+  opacity: 0;
+}
+
+/* Form Input Styles */
+input, textarea {
+  font-family: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Card Hover Effects */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: linear-gradient(135deg, #D13B3B 0%, #ff6b6b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Industrial Pattern Overlay */
+.pattern-overlay {
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
